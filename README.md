@@ -23,4 +23,4 @@
 - 🏆 Intersted In **Data Analysis & Data Science**
 - 📊 Passionate about turning raw data into **actionable business insights**
 - 📫 Reach me at: **mdmahaboob507@gmail.com**
-- 📍 Based in **Hyderabad,
+- 📍 Based in **Hyderabad,India.**
